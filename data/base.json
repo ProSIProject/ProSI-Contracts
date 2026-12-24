@@ -1,0 +1,60 @@
+{
+  "network": "Base Mainnet",
+  "chainId": 8453,
+  "token": "0xC5faBf7A49d05BB8f3013EC97DDb151431B73E76",
+  "symbol": "PSI",
+  "decimals": 8,
+  "supply": 21000000,
+  "block": 72690419,
+  "asOfUTC": "2026-12-20T01:00:59Z",
+  "accounts": [
+    {
+      "role": "PSI - Market & Liquidity Treasury",
+      "address": "0x209C7603131E0BA94380BfC7C8BeCa0bC292d627",
+      "psi": 5000000,
+      "installments": 0
+    },
+    {
+      "role": "PSI - Development Treasury",
+      "address": "0x7Fc0096966F4B7180a958321926df762c0538b34",
+      "psi": 0,
+      "installments": 0
+    },
+    {
+      "role": "PSI - Advertising Treasury",
+      "address": "0x3E838ab3438bB1a59daa80E8704543AF45ddB5F2",
+      "psi": 0,
+      "installments": 0
+    },
+    {
+      "role": "PSI - Strategic Reserve",
+      "address": "0xd1251D0F706Ef974884527F9231774A87Ec0a072",
+      "psi": 1050000,
+      "installments": 0
+    },
+    {
+      "role": "Market & Liquidity Vesting",
+      "address": "0x5e64602Bba8c4F07a6B8630887365eeaF51E9825",
+      "psi": 7600000,
+      "installments": 84
+    },
+    {
+      "role": "Development Vesting",
+      "address": "0x475C87aDaFF37e6367D97b8006424Dc905926C03",
+      "psi": 2100000,
+      "installments": 84
+    },
+    {
+      "role": "Advertising Vesting",
+      "address": "0xB9efAE78b364dEe1F9146111Af804F9a86C8aB5D",
+      "psi": 1050000,
+      "installments": 84
+    },
+    {
+      "role": "Founder Vesting",
+      "address": "0x21C533F875aD4A4aD0A5eD987706835E8e959C71",
+      "psi": 4200000,
+      "installments": 24
+    }
+  ]
+}

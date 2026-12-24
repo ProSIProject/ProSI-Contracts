@@ -1,0 +1,24 @@
+{
+  "viaIR": false,
+  "evmVersion": "cancun",
+  "optimizer": {
+    "enabled": true,
+    "runs": 200,
+    "details": {
+      "yul": false
+    }
+  },
+  "metadata": {
+    "bytecodeHash": "ipfs"
+  },
+  "outputSelection": {
+    "*": {
+      "*": [
+        "evm.bytecode.object",
+        "evm.deployedBytecode.object",
+        "evm.deployedBytecode.immutableReferences",
+        "abi"
+      ]
+    }
+  }
+}

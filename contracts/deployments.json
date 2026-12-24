@@ -1,0 +1,72 @@
+[
+  {
+    "address": "0xC5faBf7A49d05BB8f3013EC97DDb151431B73E76",
+    "transaction": "0x7fdb18966fc97fda5c2f1f2fc23ea77adbb2bcf75abf389c504ce0a9ab410fe6",
+    "build": "token",
+    "creationSHA256": "49a2066208b69d20cf37e05a66e9e50b4d6c354640b5e39b5c115cc6865aae53",
+    "argumentsSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "inputSHA256": "49a2066208b69d20cf37e05a66e9e50b4d6c354640b5e39b5c115cc6865aae53",
+    "runtimeSHA256": "166dae8e368f56482c68264eed2c0cbafc8fcba2b09e7ff43a0efe2d8641c8fe",
+    "basescan": {
+      "url": "https://basescan.org/address/0xC5faBf7A49d05BB8f3013EC97DDb151431B73E76#code",
+      "status": "Exact Match",
+      "checkedOn": "2026-12-24"
+    }
+  },
+  {
+    "address": "0x5e64602Bba8c4F07a6B8630887365eeaF51E9825",
+    "transaction": "0x60d5d6633a346e30bc367373e802bdbe8b2579d02215e4483a59122cd228688a",
+    "build": "market",
+    "creationSHA256": "9e5502d03af3e2430b60249dbb4c448c615a662b6331367d0b6501898c27d943",
+    "argumentsSHA256": "7aa64b39d82aa27559ebdc6898b878c91244fe062f3bc64ff62e9af3bc34760f",
+    "inputSHA256": "99cdd1a74a1cc4bc6c3723961cd57e7fb5a235ffadc7d92b9e3d681c7d6f7d80",
+    "runtimeSHA256": "edae9e271eed235b63b8aaa43fb8696b3ff97a309344d4aededecd8cff39ae00",
+    "basescan": {
+      "url": "https://basescan.org/address/0x5e64602Bba8c4F07a6B8630887365eeaF51E9825#code",
+      "status": "Exact Match",
+      "checkedOn": "2026-12-24"
+    }
+  },
+  {
+    "address": "0x475C87aDaFF37e6367D97b8006424Dc905926C03",
+    "transaction": "0x25b83912d5d55aead30718289d1f107b69349a29c3490b0e89c34566c8ce8454",
+    "build": "vesting",
+    "creationSHA256": "dc2424f34116153f9fd558524d7d86adb73a0218ab997d2b5e1865df3d1fcc9a",
+    "argumentsSHA256": "79d5daef750395beee7809a250c96f77e56644ec4e9975a61e8448b26a2ccd54",
+    "inputSHA256": "43573f574b761348f2e813f0c0bae8633ef38a8a5e9f56a02094641eda52c05b",
+    "runtimeSHA256": "bb5c97935a8818b134bd28fb4fa9557d0e67db1a7cee517dc01bde8e87293423",
+    "basescan": {
+      "url": "https://basescan.org/address/0x475C87aDaFF37e6367D97b8006424Dc905926C03#code",
+      "status": "Exact Match",
+      "checkedOn": "2026-12-24"
+    }
+  },
+  {
+    "address": "0xB9efAE78b364dEe1F9146111Af804F9a86C8aB5D",
+    "transaction": "0xa9d553036f9c531aa4e47bbfa6c5b7cb8efdaae6197c020d26525c7668e8b606",
+    "build": "vesting",
+    "creationSHA256": "dc2424f34116153f9fd558524d7d86adb73a0218ab997d2b5e1865df3d1fcc9a",
+    "argumentsSHA256": "c7cafb5cd7b13849bb1bda67311e04c385ea79b197bde734d2e254d7c890d665",
+    "inputSHA256": "713e0444408d4ef8b59b0f29f61d474592e51e18863ccb99f976f84611576668",
+    "runtimeSHA256": "14ad464c4b37d51e735c4cc48dbd3c8504a7ab04a1d4763fe0ff53dccac02e90",
+    "basescan": {
+      "url": "https://basescan.org/address/0xB9efAE78b364dEe1F9146111Af804F9a86C8aB5D#code",
+      "status": "Exact Match",
+      "checkedOn": "2026-12-24"
+    }
+  },
+  {
+    "address": "0x21C533F875aD4A4aD0A5eD987706835E8e959C71",
+    "transaction": "0x318e74966c6ab614695d2e01bdeb807c70c4720201e07c1bdcd17cadbcf90c58",
+    "build": "vesting",
+    "creationSHA256": "dc2424f34116153f9fd558524d7d86adb73a0218ab997d2b5e1865df3d1fcc9a",
+    "argumentsSHA256": "faf60758a0816557a175f0b5e63aeedd43a8acafb6a3bbbff36aea771b9c58ce",
+    "inputSHA256": "c1f38a5eff35acb0ed43436e7f6d3324d64ec177bc6a458cf9cfbe8a18b63842",
+    "runtimeSHA256": "3de35b5ba086f394715e10a80a02c7ba32dc788c808ce547c1df977b1bdaaf45",
+    "basescan": {
+      "url": "https://basescan.org/address/0x21C533F875aD4A4aD0A5eD987706835E8e959C71#code",
+      "status": "Exact Match",
+      "checkedOn": "2026-12-24"
+    }
+  }
+]

@@ -1,0 +1,15 @@
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.keystore
+*.db
+*.sqlite*
+*.zip
+*.tar*
+private/
+backups/
+node_modules/
+__pycache__/
+.DS_Store
